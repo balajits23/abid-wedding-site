@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//Nikah and Valima//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nikah-valima-20261226-1798264800000@wedding-invitation
+DTSTAMP:20261206T000000Z
+DTSTART:20261226T060000Z
+DTEND:20261226T100000Z
+SUMMARY:Nikah & Valima — Syed Abid & Umais Rifah
+LOCATION:White Palace\, Madari Palya\, Shimoga\, Karnataka\, India
+DESCRIPTION:Nikah: 11:30 AM. Valima: after Namaz-e-Zohar. Saturday\, 26 D
+ ecember 2026 (16th Rajab 1448 Hijri). May Allah bless the couple.
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Nikah & Valima tomorrow — InshaAllah
+END:VALARM
+END:VEVENT
+END:VCALENDAR
